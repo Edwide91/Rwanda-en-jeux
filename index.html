@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#164b37">
+  <meta name="description" content="Rwanda En Jeux — découvrez le patrimoine de Huye à travers cinq missions interactives.">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="stylesheet" href="styles.css">
+  <title>Rwanda En Jeux — Huye</title>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="Rwanda En Jeux, accueil"><span class="brand-mark">R</span><span>RWANDA <b>EN JEUX</b><small>HUYE · PATRIMOINE & DÉCOUVERTE</small></span></a>
+    <label class="language"><span class="sr-only">Language</span><select id="language" aria-label="Choose language"><option value="fr">🇫🇷 Français</option><option value="en">🇬🇧 English</option><option value="rw">🇷🇼 Kinyarwanda</option></select></label>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow" data-i18n="eyebrow">UNE AVENTURE CULTURELLE À HUYE</p>
+        <h1 data-i18n="heroTitle">Explorez.<br>Jouez. Découvrez.</h1>
+        <p class="hero-lead" data-i18n="heroLead">Partez à la découverte du patrimoine rwandais à travers cinq missions interactives au Musée ethnographique de Huye.</p>
+        <div class="hero-actions"><button class="button primary" id="startBtn" data-i18n="start">Commencer l'aventure</button><span class="meta">5 <span data-i18n="missions">missions</span> · 100 points</span></div>
+      </div>
+      <div class="hill-art" role="img" aria-label="Illustration de collines verdoyantes du Rwanda"><div class="sun"></div><div class="hill h1"></div><div class="hill h2"></div><div class="hill h3"></div><div class="hill h4"></div><div class="art-caption">LAND OF A THOUSAND HILLS</div></div>
+    </section>
+
+    <section class="intro-strip"><div><span class="strip-number">01</span><p data-i18n="strip1">Observez le patrimoine</p></div><div><span class="strip-number">02</span><p data-i18n="strip2">Résolvez les énigmes</p></div><div><span class="strip-number">03</span><p data-i18n="strip3">Gagnez des récompenses</p></div></section>
+
+    <section id="missions" class="section">
+      <div class="section-heading"><div><p class="eyebrow" data-i18n="journey">VOTRE PARCOURS</p><h2 data-i18n="missionsTitle">Cinq clés du patrimoine</h2><p class="muted" data-i18n="missionsLead">Chaque mission vous fait découvrir une facette de l'histoire et de la culture rwandaises.</p></div><div class="score-pill"><strong id="score">0</strong><span>/ 100 <small data-i18n="points">points</small></span></div></div>
+      <div id="missionGrid" class="mission-grid"></div>
+    </section>
+
+    <section id="passport" class="passport">
+      <div><p class="eyebrow" data-i18n="passportEyebrow">VOTRE PROGRESSION</p><h2 data-i18n="passportTitle">Passeport de l'explorateur</h2><p class="muted" data-i18n="passportLead">Vos missions terminées et vos points sont conservés sur cet appareil.</p></div>
+      <div class="passport-card"><div class="passport-top"><span>RWANDA EN JEUX</span><span>HUYE · 01</span></div><div class="passport-emblem">✦</div><h3 data-i18n="explorer">Explorateur du patrimoine</h3><div class="progress-track"><span id="progressBar"></span></div><div class="passport-bottom"><span id="completed">0 / 5</span><strong id="passportScore">0 PTS</strong></div></div>
+    </section>
+
+    <section id="about" class="about"><p class="eyebrow" data-i18n="aboutEyebrow">À PROPOS DU PROJET</p><h2 data-i18n="aboutTitle">Le patrimoine devient une aventure.</h2><p data-i18n="aboutText">Rwanda En Jeux est un concept de tourisme culturel et éducatif qui invite les visiteurs à apprendre en explorant, en observant et en jouant. Cette première version est un prototype de démonstration consacré à Huye.</p><p class="notice" data-i18n="notice">Prototype non officiel : les objets, emplacements et activités doivent être vérifiés avec le Musée ethnographique avant toute utilisation sur place.</p></section>
+  </main>
+
+  <nav class="bottom-nav" aria-label="Main navigation"><a href="#home" data-i18n="navHome">Accueil</a><a href="#missions" data-i18n="navMissions">Missions</a><a href="#passport" data-i18n="navPassport">Passeport</a><a href="#about" data-i18n="navAbout">À propos</a></nav>
+
+  <dialog id="missionDialog" class="mission-dialog"><form method="dialog"><button class="close" aria-label="Close">×</button></form><div id="dialogContent"></div></dialog>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <script src="app.js"></script>
+</body>
+</html>
